@@ -1,0 +1,44 @@
+[
+  {
+    "id": "salmo-1",
+    "titulo": "Salmo 1 — Quem tem raiz permanece de pé",
+    "sinopse": "Leitura completa do Salmo 1 com reflexão: quem medita na Palavra é como árvore plantada junto às águas.",
+    "categoria": "Salmos",
+    "ano": 2026,
+    "duracaoMin": 2,
+    "classificacao": "Livre",
+    "posterUrl": "https://i.ytimg.com/vi/gJpv2yeFmis/hqdefault.jpg",
+    "youtubeId": "gJpv2yeFmis",
+    "destaque": true,
+    "ordem": 1,
+    "tags": ["fé", "paz", "devocional"]
+  },
+  {
+    "id": "conheca-genesis",
+    "titulo": "Conheça o Livro de Gênesis — Onde Tudo Começou",
+    "sinopse": "Episódio 1 da série Conheça o Livro. Estreia domingo, 20/12 às 18h, no canal Mundo Gospel.",
+    "categoria": "Documentários",
+    "ano": 2026,
+    "duracaoMin": 3,
+    "classificacao": "Livre",
+    "posterUrl": "https://i.ytimg.com/vi/a1ZsCNWRxaQ/hqdefault.jpg",
+    "youtubeId": "a1ZsCNWRxaQ",
+    "destaque": false,
+    "ordem": 2,
+    "tags": ["estudo", "bíblia", "fé"]
+  },
+  {
+    "id": "devocional-2026-12-19-novo-comeco",
+    "titulo": "Devocional da Manhã — Novo começo | Lamentações 3:22-23",
+    "sinopse": "Primeira Devocional da Manhã do canal Mundo Gospel: as misericórdias do Senhor se renovam a cada manhã.",
+    "categoria": "Devocional",
+    "ano": 2026,
+    "duracaoMin": 3,
+    "classificacao": "Livre",
+    "posterUrl": "https://i.ytimg.com/vi/Wsf_AlDo88M/hqdefault.jpg",
+    "youtubeId": "Wsf_AlDo88M",
+    "destaque": false,
+    "ordem": 3,
+    "tags": ["devocional", "fé", "manhã", "novo começo"]
+  }
+]
