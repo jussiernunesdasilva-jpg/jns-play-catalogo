@@ -11,7 +11,11 @@
     "youtubeId": "gJpv2yeFmis",
     "destaque": true,
     "ordem": 1,
-    "tags": ["fé", "paz", "devocional"]
+    "tags": [
+      "fé",
+      "paz",
+      "devocional"
+    ]
   },
   {
     "id": "conheca-genesis",
@@ -25,7 +29,11 @@
     "youtubeId": "a1ZsCNWRxaQ",
     "destaque": false,
     "ordem": 2,
-    "tags": ["estudo", "bíblia", "fé"]
+    "tags": [
+      "estudo",
+      "bíblia",
+      "fé"
+    ]
   },
   {
     "id": "devocional-2026-12-19-novo-comeco",
@@ -39,6 +47,49 @@
     "youtubeId": "Wsf_AlDo88M",
     "destaque": false,
     "ordem": 3,
-    "tags": ["devocional", "fé", "manhã", "novo começo"]
+    "tags": [
+      "devocional",
+      "fé",
+      "manhã",
+      "novo começo"
+    ]
+  },
+  {
+    "id": "salmo-2",
+    "titulo": "Salmo 2 — Deus continua no trono",
+    "sinopse": "Versículos-chave do Salmo 2 com reflexão: Deus continua no trono, acima de toda oposição.",
+    "categoria": "Salmos",
+    "ano": 2026,
+    "duracaoMin": 2,
+    "classificacao": "Livre",
+    "posterUrl": "https://i.ytimg.com/vi/LfoWUqmBgv4/hqdefault.jpg",
+    "youtubeId": "LfoWUqmBgv4",
+    "destaque": false,
+    "ordem": 4,
+    "tags": [
+      "fé",
+      "paz",
+      "salmos"
+    ]
+  },
+  {
+    "id": "devocional-2026-12-20-paz-coracao-ansioso",
+    "titulo": "Devocional da Manhã — Paz para o coração ansioso | Filipenses 4:6-7",
+    "sinopse": "Devocional da Manhã de 20/12: entregar a ansiedade a Deus em oração e receber a paz que guarda o coração.",
+    "categoria": "Devocional",
+    "ano": 2026,
+    "duracaoMin": 3,
+    "classificacao": "Livre",
+    "posterUrl": "https://i.ytimg.com/vi/xKDJko5OOjA/hqdefault.jpg",
+    "youtubeId": "xKDJko5OOjA",
+    "destaque": false,
+    "ordem": 5,
+    "tags": [
+      "devocional",
+      "fé",
+      "manhã",
+      "paz",
+      "ansiedade"
+    ]
   }
 ]
